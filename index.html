@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ishrath | Portfolio 🦋</title>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Quicksand',sans-serif}
+body{background:#0A0014;color:#fff;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+
+/* Floating Butterflies */
+.butterfly{position:fixed;font-size:28px;z-index:1;opacity:.8;animation:float 6s ease-in-out infinite;pointer-events:none}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-10deg)}50%{transform:translateY(-25px) rotate(10deg)}}
+.b1{top:15%;left:5%}.b2{top:60%;left:88%;animation-delay:1s}.b3{top:35%;left:92%;font-size:20px;animation-delay:2s}.b4{top:80%;left:8%;font-size:20px}
+
+/* Nav */
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 6%;position:sticky;top:0;background:rgba(10,0,20,.85);backdrop-filter:blur(10px);z-index:10}
+.logo{font-family:'Poppins';font-weight:800;font-size:22px}.logo span{color:#A855F7}
+nav a{margin-left:20px;font-weight:600;font-size:14px;opacity:.9}
+nav a:hover{color:#E9D5FF}
+
+/* Hero */
+.hero{text-align:center;padding:70px 20px 40px;position:relative;z-index:2}
+.hero-pic{width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid #A855F7;box-shadow:0 0 40px #A855F7,0 0 80px #7C3AED;margin-bottom:20px}
+.hero h1{font-family:'Poppins';font-size:42px;line-height:1.1}
+.hero h1 span{background:linear-gradient(90deg,#A855F7,#E9D5FF);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#D8B4FE;margin:12px 0 22px;font-size:16px}
+.btn{display:inline-block;padding:12px 24px;border-radius:30px;font-weight:700;margin:5px}
+.btn-purple{background:#A855F7;color:#fff;box-shadow:0 5px 20px rgba(168,85,247,.5)}
+.btn-outline{border:2px solid #A855F7;color:#E9D5FF}
+
+/* Sections */
+section{padding:50px 6%;max-width:1000px;margin:auto;position:relative;z-index:2}
+h2{font-family:'Poppins';font-size:28px;margin-bottom:8px}
+h2 span{color:#A855F7}
+.sub{color:#C4B5FD;margin-bottom:25px}
+
+/* Skills */
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.pill{background:#1E1033;border:1px solid #A855F7;padding:8px 16px;border-radius:20px;font-weight:600;font-size:14px}
+
+/* Projects */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.hero h1{font-size:32px}}
+.card{background:linear-gradient(145deg,#1A0B2E,#0A0014);border:1px solid #7C3AED;border-radius:22px;padding:24px;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 15px 40px rgba(168,85,247,.35)}
+.card .icon{font-size:36px}
+.card h3{font-family:'Poppins';font-size:21px;margin:10px 0 6px}
+.card p{color:#D8B4FE;font-size:14px;line-height:1.6;min-height:66px}
+.tag{display:inline-block;background:#A855F7;color:#fff;font-size:11px;font-weight:700;padding:4px 10px;border-radius:20px;margin:10px 4px 14px 0}
+.link{color:#E9D5FF;font-weight:700;font-size:14px}
+
+/* About + Contact */
+.about{background:#150826;border:1px solid #3B1470;border-radius:22px;padding:25px;line-height:1.7;color:#E9D5FF}
+.contact{text-align:center;padding-bottom:70px}
+footer{text-align:center;padding:20px;color:#A78BFA;font-size:13px}
+</style>
+</head>
+<body>
+
+<div class="butterfly b1">🦋</div><div class="butterfly b2">🦋</div><div class="butterfly b3">✨</div><div class="butterfly b4">🦋</div>
+
+<nav>
+<div class="logo">ISHRATH<span> 🦋</span></div>
+<div><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+</nav>
+
+<div class="hero">
+<!-- Replace src with your pic link later -->
+<img class="hero-pic" src="https://github.com/ishrathtech.png" alt="Ishrath">
+<h1>Hi, I'm <span>Ishrath</span> 🦋</h1>
+<p>DREAM • CODE • BUILD 🚀<br>B.Tech 1st Year | Aspiring Developer | Python Lover</p>
+<a class="btn btn-purple" href="#projects">View My Projects ↓</a>
+<a class="btn btn-outline" href="https://github.com/ishrathtech" target="_blank">GitHub ↗</a>
+</div>
+
+<section id="about">
+<h2>About <span>Me</span></h2>
+<p class="sub">A little about my journey</p>
+<div class="about">
+I'm a first-year B.Tech student from Hyderabad, learning to turn ideas into code. I started with Python and fell in love with building small, fun projects that actually work. My goal? To grow from cute mini-projects to real apps that people love. 💜<br><br>
+<b>Currently Learning:</b> Python • Problem Solving • Web Dev
+</div>
+<br>
+<div class="skills">
+<span class="pill">🐍 Python</span><span class="pill">💻 Git & GitHub</span><span class="pill">🎨 Canva</span><span class="pill">🌐 HTML</span><span class="pill">✨ Creativity</span>
+</div>
+</section>
+
+<section id="projects">
+<h2>My <span>Projects</span> 💜</h2>
+<p class="sub">Both built with Python - my favourite language!</p>
+<div class="grid">
+
+<div class="card">
+<div class="icon">🧮</div>
+<h3>Python Calculator</h3>
+<p>A clean and simple calculator built in Python. Do addition, subtraction, multiplication, division - all in one cute console app. My first step into logic & coding!</p>
+<span class="tag">PYTHON</span><span class="tag">BEGINNER</span><br>
+<a class="link" href="https://github.com/ishrathtech" target="_blank">View on GitHub →</a>
+</div>
+
+<div class="card">
+<div class="icon">🎮</div>
+<h3>Hangman Game</h3>
+<p>A fun word-guessing game in Python! Guess the letters, save the hangman, and win. Built with loops, conditions & random words - my favourite project to play with friends!</p>
+<span class="tag">PYTHON</span><span class="tag">GAME</span><br>
+<a class="link" href="https://github.com/ishrathtech" target="_blank">View on GitHub →</a>
+</div>
+
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Let's <span>Connect!</span></h2>
+<p class="sub">Open to learning, collabs & hackathons</p>
+<a class="btn btn-purple" href="https://github.com/ishrathtech" target="_blank">GitHub</a>
+<a class="btn btn-outline" href="https://www.linkedin.com/in/ishrathtech" target="_blank">LinkedIn</a>
+</section>
+
+<footer>Made with 💜 + 🦋 by Ishrath • 2026</footer>
+
+</body>
+</html>
